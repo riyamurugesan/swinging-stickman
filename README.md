@@ -1,9 +1,15 @@
-# COMP590-assn03
-## Riya Murugesan
+# Swinging Stickman
 
-The user input I added:
-- Pressing the Down Arrow key decreases the speed of the stickman's swinging.
--  Pressing the Up Arrow key increases the speed of the stickman's swinging.
-   - Use it to increase the difficulty of the mechanic listed below!
-- If you press the Space Bar right as the stickman reaches the top of his swing (when he's moving forwards), he will smile BIG!
-    - If the space bar is clicked and he is **_not_** at the top of his swing, he will frown :(
+An interactive 2D animation built from scratch using HTML5 Canvas and JavaScript for UNC Chapel Hill's COMP 590 (VR and Game Development). It implements a deterministic game loop with user interaction and hierarchical transformations to bring a simple swinging game to life!
+
+### Controls
+
+• ↑ / ↓ Arrows: Increase or decrease the stickman's swing speed to adjust the difficulty.
+
+• Spacebar: Hit right at the top of his forward swing to make him smile BIG — miss the timing and he frowns :( .
+
+### What It Demonstrates
+
+• **Fixed-Timestep, Variable-Rendering Loop:** Decouples physics/animation updates from frame rendering for smooth, consistent motion across different refresh rates.
+
+• **Hierarchical Transformations:** Nested rotations and translations (`save()`/`restore()`) so limbs and facial expressions move together naturally.
