@@ -2,6 +2,15 @@
 
 An interactive 2D animation built from scratch using HTML5 Canvas and JavaScript for UNC Chapel Hill's COMP 590 (VR and Game Development). It implements a deterministic game loop with user interaction and hierarchical transformations to bring a simple swinging game to life!
 
+### Game Setup
+
+Clone the repository:
+
+```
+git clone https://github.com/riyamurugesan/swinging-stickman.git
+```
+Open `index.html` and prepare to swing!
+
 ### Controls
 
 • ↑ / ↓ Arrows: Increase or decrease the stickman's swing speed to adjust the difficulty.
@@ -13,3 +22,4 @@ An interactive 2D animation built from scratch using HTML5 Canvas and JavaScript
 • **Fixed-Timestep, Variable-Rendering Loop:** Decouples physics/animation updates from frame rendering for smooth, consistent motion across different refresh rates.
 
 • **Hierarchical Transformations:** Nested rotations and translations (`save()`/`restore()`) so limbs and facial expressions move together naturally.
+
