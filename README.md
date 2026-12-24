@@ -1,5 +1,8 @@
 # Swinging Stickman
 
+<img width="493" height="318" alt="Screenshot 2026-12-24 at 3 13 10 PM" src="https://github.com/user-attachments/assets/01a4d52c-2ee5-48c4-af5c-1cd0f4d13ee1" />
+
+
 An interactive 2D animation built from scratch using HTML5 Canvas and JavaScript for UNC Chapel Hill's COMP 590 (VR and Game Development). It implements a deterministic game loop with user interaction and hierarchical transformations to bring a simple swinging game to life!
 
 ### Game Setup
